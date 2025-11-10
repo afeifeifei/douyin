@@ -232,7 +232,7 @@
 			if(curMap[p1.x][p1.y]==1) return false;//若果前面是墙，不通过
 			if (curMap[p1.x][p1.y]==3 || curMap[p1.x][p1.y]==5)
 			{//若果小人前面是箱子那就还需要判断箱子前面有没有障碍物(箱子/墙)
-				if (curMap[p2.x][p2.y]==1 || curMap[p2.x][p2.y]==3)
+				if (curMap[p2.x][p2.y]==1 || curMap[p2.x][p2.y]==3 || curMap[p2.x][p2.y]==5)
 				{
 					return false;
 				}
